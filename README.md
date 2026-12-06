@@ -3,12 +3,12 @@
   <img src="banner-github.png" alt="Miguel Brea - Software Developer" width="80%" />
 </p>
 
-<h1 align="center">👋 ¡Hola! Soy <strong>Miguel Brea</strong></h1>
+<h1 align="center"> ¡Hola! Soy <strong>Miguel Brea</strong></h1>
 
 <p align="center">
-  💻 Desarrollador de Aplicaciones Multiplataforma | Técnico Informático para la Administración del Estado
+  Desarrollador de Aplicaciones Multiplataforma | Técnico Informático para la Administración del Estado
   <br>
-  🚀 Creando proyectos, explorando tecnologías y aprendiendo a través del desarrollo de software.
+  Creando proyectos, explorando tecnologías y aprendiendo a través del desarrollo de software.
 </p>
 
 <hr>

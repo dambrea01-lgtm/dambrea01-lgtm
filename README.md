@@ -1,6 +1,6 @@
  <!-- Banner -->
 <p align="center">
-  <img src="banner2.png" alt="Miguel Brea - Software Developer" width="80%" />
+  <img src="banner-github.png" alt="Miguel Brea - Software Developer" width="80%" />
 </p>
 
 <h1 align="center">👋 ¡Hola! Soy <strong>Miguel Brea</strong></h1>

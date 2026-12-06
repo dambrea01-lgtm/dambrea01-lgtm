@@ -1,3 +1,6 @@
+[🇬🇧 English](README.md) | [🇪🇸 Español](README.es.md)
+
+---
 
 <!-- Banner -->
 <p align="center">
@@ -121,19 +124,31 @@
 <h2>🧩 Projects</h2>
 
 <p>
-  This space will primarily be dedicated to my own projects under development.
+  This space is dedicated to my own projects, where I explore ideas, experiment with technologies and put what I learn into practice.
+</p>
+
+<h3>🔐 Password Manager</h3>
+
+<p>
+  My first project in this initiative is a <strong>Password Manager</strong>, currently in its initial development stage.
 </p>
 
 <p>
-  Each repository will have its own identity, objectives and evolution. My goal is to share both the code and the development process, technical decisions and knowledge gained along the way.
-</p>
-
-<p align="center">
-  <em>🚧 New projects coming soon...</em>
+  The goal is to build a password management application while exploring Java, software architecture, secure data handling and, in later stages, cross-platform development with Flutter and Dart.
 </p>
 
 <p>
-  As I develop new ideas, I will gradually add the projects that become part of this initiative.
+  <a href="https://github.com/dambrea01-lgtm/password-manager"><strong>🔗 View Password Manager repository</strong></a>
+</p>
+
+<h3>🚧 More Projects Coming Soon</h3>
+
+<p>
+  New projects will be added as I develop more ideas and explore different technologies. Each project will have its own objectives, technical decisions and development journey.
+</p>
+
+<p>
+  My goal is to share not only the finished results, but also the code, documentation, challenges and knowledge gained throughout the process.
 </p>
 
 <hr>
@@ -165,15 +180,6 @@
 </p>
 
 <p>
-  If you would like to exchange ideas, collaborate on a project or simply share knowledge about software development, I would be happy to hear from you.
-</p>
-
-<hr>
-
-<h2 align="center">✨ <em>Create. Experiment. Learn. Evolve.</em></h2>
-
-<p align="center">
-  Building software, one project at a time.
-</p>
+  If you would like to exchange ideas, collaborate on
 
 

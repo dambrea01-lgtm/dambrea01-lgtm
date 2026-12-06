@@ -1,159 +1,160 @@
- <!-- Banner -->
+
+<!-- Banner -->
 <p align="center">
   <img src="banner-github.png" alt="Miguel Brea - Software Developer" width="80%" />
 </p>
 
 <p align="center">
-  Desarrollador de Aplicaciones Multiplataforma | Técnico Informático para la Administración del Estado
+  Multiplatform Software Developer | IT Technician in Spain's Public Administration
   <br>
-  Creando proyectos, explorando tecnologías y aprendiendo a través del desarrollo de software.
+  Building projects, exploring technologies and learning through software development.
 </p>
 
 <hr>
 
-<h2>🚀 Sobre mí</h2>
+<h2>🚀 About Me</h2>
 
 <p>
-  Soy graduado en <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> y actualmente trabajo como <strong>Técnico Informático para la Administración del Estado</strong>.
+  I graduated in <strong>Multiplatform Application Development (DAM)</strong> and currently work as an <strong>IT Technician in Spain's Public Administration</strong>.
 </p>
 
 <p>
-  Mi interés por la programación va más allá del ámbito profesional. Me gusta experimentar con nuevas tecnologías, desarrollar ideas propias y aprender construyendo proyectos desde cero.
+  My interest in programming goes beyond my professional career. I enjoy experimenting with new technologies, developing my own ideas and learning by building projects from scratch.
 </p>
 
 <p>
-  Este repositorio nace con una idea: <strong>crear proyectos, explorar diferentes tecnologías y compartir el proceso de desarrollo con la comunidad.</strong>
+  This repository is built around one idea: <strong>creating projects, exploring different technologies and sharing the development process with the community.</strong>
 </p>
 
 <p>
-  Mi objetivo no es limitarme a un lenguaje o tecnología, sino investigar, experimentar, probar soluciones, mejorar arquitecturas y descubrir hasta dónde puede llegar cada proyecto.
+  My goal is not to limit myself to a single programming language or technology, but to research, experiment, test solutions, improve architectures and discover how far each project can go.
 </p>
 
 <hr>
 
-<h2>🎯 Filosofía de desarrollo</h2>
+<h2>🎯 Development Philosophy</h2>
 
 <p>
-  Mi forma de aprender y evolucionar como desarrollador se basa en construir proyectos propios, experimentar con diferentes herramientas y compartir conocimientos.
+  My approach to learning and growing as a developer is based on building my own projects, experimenting with different tools and sharing knowledge.
 </p>
 
 <ul>
-  <li>💡 <strong>Crear:</strong> desarrollar proyectos a partir de ideas, problemas o necesidades reales.</li>
-  <li>🧪 <strong>Experimentar:</strong> probar diferentes lenguajes, tecnologías, herramientas y arquitecturas.</li>
-  <li>📚 <strong>Aprender:</strong> incorporar nuevos conocimientos y afrontar nuevos retos en cada proyecto.</li>
-  <li>🌍 <strong>Compartir:</strong> publicar código, documentación y avances para fomentar la colaboración.</li>
-  <li>🚀 <strong>Evolucionar:</strong> explorar nuevas posibilidades y llevar cada proyecto tan lejos como su potencial permita.</li>
+  <li>💡 <strong>Create:</strong> develop projects based on ideas, problems or real-world needs.</li>
+  <li>🧪 <strong>Experiment:</strong> explore different programming languages, technologies, tools and architectures.</li>
+  <li>📚 <strong>Learn:</strong> acquire new knowledge and take on new challenges with every project.</li>
+  <li>🌍 <strong>Share:</strong> publish code, documentation and progress to encourage collaboration.</li>
+  <li>🚀 <strong>Evolve:</strong> explore new possibilities and take each project as far as its potential allows.</li>
 </ul>
 
 <hr>
 
-<h2>🔄 Evolución de cada proyecto</h2>
+<h2>🔄 The Evolution of Each Project</h2>
 
 <p>
-  Cada proyecto nace de una idea y tiene la posibilidad de evolucionar a su propio ritmo. Mi intención es comenzar desarrollando soluciones funcionales con diferentes lenguajes y tecnologías, aprender durante el proceso y explorar nuevas posibilidades conforme cada proyecto crezca.
+  Every project starts with an idea and has the potential to evolve at its own pace. My intention is to begin by developing functional solutions using different programming languages and technologies, learning throughout the process and exploring new possibilities as each project grows.
 </p>
 
 <p>
-  El recorrido que quiero seguir es:
+  The development journey I aim to follow consists of four stages:
 </p>
 
-<h3>💡 01. Idea y planteamiento</h3>
+<h3>💡 01. Idea and Planning</h3>
 
 <p>
-  Identificar un problema, una necesidad o una idea interesante. Investigar, definir objetivos y establecer las bases del proyecto.
+  Identify a problem, a need or an interesting idea. Research, define objectives and establish the foundations of the project.
 </p>
 
-<h3>💻 02. Desarrollo inicial</h3>
+<h3>💻 02. Initial Development</h3>
 
 <p>
-  Construir una primera versión funcional utilizando lenguajes y tecnologías generales como <strong>Java, Python, C#, .NET</strong> u otras herramientas que permitan desarrollar la solución.
+  Build a first functional version using general-purpose programming languages and technologies such as <strong>Java, Python, C#, .NET</strong> or other tools suitable for developing the solution.
 </p>
 
-<h3>📱 03. Evolución multiplataforma</h3>
+<h3>📱 03. Cross-Platform Evolution</h3>
 
 <p>
-  Cuando el proyecto tenga una base sólida, explorar su evolución hacia aplicaciones para <strong>móvil, escritorio y web</strong>, utilizando <strong>Flutter y Dart</strong> para desarrollar una interfaz multiplataforma.
+  Once the project has a solid foundation, explore its evolution into applications for <strong>mobile, desktop and web</strong>, using <strong>Flutter and Dart</strong> to develop a cross-platform user interface.
 </p>
 
-<h3>🚀 04. Posible producto profesional</h3>
+<h3>🚀 04. Potential Professional Product</h3>
 
 <p>
-  Si el proyecto crece, demuestra potencial y tiene utilidad real, explorar la posibilidad de convertirlo en una aplicación profesional que pueda llegar a usuarios y al mercado.
+  If the project grows, demonstrates potential and provides real value, explore the possibility of turning it into a professional application that can reach users and the market.
 </p>
 
 <p>
-  <strong>No todos los proyectos tienen que llegar a la última etapa.</strong> El objetivo principal es aprender, experimentar, compartir conocimientos y construir soluciones. 
+  <strong>Not every project needs to reach the final stage.</strong> The main goal is to learn, experiment, share knowledge and build solutions.
 </p>
 
 <hr>
 
-<h2>🛠️ Tecnologías y herramientas</h2>
+<h2>🛠️ Technologies and Tools</h2>
 
 <p>
-  Mi intención es trabajar con diferentes tecnologías, sin limitarme a un único lenguaje o ecosistema.
+  I aim to work with different technologies without limiting myself to a single programming language or ecosystem.
 </p>
 
-<h3>Lenguajes y desarrollo backend</h3>
+<h3>Programming Languages and Backend Development</h3>
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,cs,dotnet,js,php" />
 </p>
 
-<h3>Desarrollo multiplataforma</h3>
+<h3>Cross-Platform Development</h3>
 
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" />
 </p>
 
-<h3>Bases de datos y herramientas</h3>
+<h3>Databases and Tools</h3>
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,docker,vscode" />
 </p>
 
 <p>
-  Estas tecnologías representan algunas de las herramientas con las que quiero experimentar y seguir creciendo. La selección irá evolucionando conforme avance en nuevos proyectos.
+  These technologies represent some of the tools I want to experiment with and continue growing through. This selection will evolve as I work on new projects.
 </p>
 
 <hr>
 
-<h2>🧩 Proyectos</h2>
+<h2>🧩 Projects</h2>
 
 <p>
-  Este espacio estará dedicado principalmente a proyectos propios en desarrollo.
+  This space will primarily be dedicated to my own projects under development.
 </p>
 
 <p>
-  Cada repositorio tendrá su propia identidad, objetivos y evolución. La idea es compartir tanto el código como el proceso de construcción, las decisiones técnicas y los conocimientos adquiridos.
+  Each repository will have its own identity, objectives and evolution. My goal is to share both the code and the development process, technical decisions and knowledge gained along the way.
 </p>
 
 <p align="center">
-  <em>🚧 Nuevos proyectos en camino...</em>
+  <em>🚧 New projects coming soon...</em>
 </p>
 
 <p>
-  Conforme vaya desarrollando nuevas ideas, iré incorporando aquí los proyectos que formen parte de esta iniciativa.
+  As I develop new ideas, I will gradually add the projects that become part of this initiative.
 </p>
 
 <hr>
 
-<h2>🤝 Comunidad y colaboración</h2>
+<h2>🤝 Community and Collaboration</h2>
 
 <p>
-  Me gustaría que este repositorio se convirtiera poco a poco en un espacio donde compartir proyectos, intercambiar conocimientos y colaborar con otros desarrolladores.
+  I would like this repository to gradually become a space for sharing projects, exchanging knowledge and collaborating with other developers.
 </p>
 
 <p>
-  Si alguna idea te resulta interesante, encuentras algo que mejorar o quieres aportar nuevas funcionalidades, las sugerencias y contribuciones serán bienvenidas.
+  If you find any of my ideas interesting, spot something that could be improved or would like to contribute new features, suggestions and contributions are always welcome.
 </p>
 
 <p>
-  No importa si estás empezando o tienes experiencia: siempre hay algo nuevo que aprender y aportar.
+  Whether you are just starting out or already have experience, there is always something new to learn and contribute.
 </p>
 
 <hr>
 
-<h2>📫 Contacto</h2>
+<h2>📫 Contact</h2>
 
 <p>
   📧 Email: <a href="mailto:dambrea01@gmail.com"><strong>dambrea01@gmail.com</strong></a>
@@ -164,15 +165,15 @@
 </p>
 
 <p>
-  Si quieres intercambiar ideas, colaborar en algún proyecto o simplemente compartir conocimientos sobre desarrollo de software, estaré encantado de conocer nuevas propuestas.
+  If you would like to exchange ideas, collaborate on a project or simply share knowledge about software development, I would be happy to hear from you.
 </p>
 
 <hr>
 
-<h2 align="center">✨ <em>Crear. Experimentar. Aprender. Evolucionar.</em></h2>
+<h2 align="center">✨ <em>Create. Experiment. Learn. Evolve.</em></h2>
 
 <p align="center">
-  Construyendo software, un proyecto a la vez.
+  Building software, one project at a time.
 </p>
 
 

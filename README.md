@@ -84,7 +84,7 @@
 </p>
 
 <p>
-  <strong>No todos los proyectos tienen que llegar a la última etapa.</strong> El objetivo principal es aprender, experimentar, compartir conocimientos y construir soluciones. Si alguno llega más lejos, será una oportunidad para llevarlo al siguiente nivel.
+  <strong>No todos los proyectos tienen que llegar a la última etapa.</strong> El objetivo principal es aprender, experimentar, compartir conocimientos y construir soluciones. 
 </p>
 
 <hr>
